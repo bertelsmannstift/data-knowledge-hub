@@ -1,6 +1,6 @@
 import React from "react";
 
-const AuthorCard = ({ name, avatar, avatarSrc, position, website, twitter, scholar, mastodon, linkedin, bluesky  }) => (
+const AuthorCard = ({ name, avatar, avatarSrc, position, website, twitter, scholar, mastodon, linkedin, bluesky, github  }) => (
   // make card with author information
   <div
     style={{
@@ -51,6 +51,7 @@ const AuthorCard = ({ name, avatar, avatarSrc, position, website, twitter, schol
         <a style={{display: scholar ? 'inline' : 'none', marginLeft: '2px'}} href={scholar} target="_blank">Google Scholar </a>
         <a style={{display: linkedin ? 'inline' : 'none', marginLeft: '2px'}} href={linkedin} target="_blank">LinkedIn </a>
         <a style={{display: bluesky ? 'inline' : 'none', marginLeft:'2px'}} href={bluesky} target="_blank">Bluesky </a>
+        <a style={{display: github ? 'inline' : 'none', marginLeft: '2px'}} href={github} target="_blank">GitHub </a>
       </div>
     </div>
   </div>
