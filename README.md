@@ -4,7 +4,7 @@ The Data Knowledge Hub is an initiative designed to serve as a central resource 
 
 ## Why
 
-Disinformation is becoming increasingly dynamic and widespread in the digital space, especially on major social platforms. Algorithms and platform design features often amplify disinformation, hate, and incitement. This project seeks to address these challenges by enabling more effective data-driven reasearch of social media.
+Disinformation is becoming increasingly dynamic and widespread in the digital space, especially on major social platforms. Algorithms and platform design features often amplify disinformation, hate, and incitement. This project seeks to address these challenges by enabling more effective data-driven research of social media.
 
 ## How
 
